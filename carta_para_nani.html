@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Para Nani 💗</title>
+<style>
+:root{--pink:#f7a9c4;--deep:#c94f82;--cream:#fff8fb;--ink:#71364f}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font-family:Georgia,serif;color:var(--ink);background:radial-gradient(circle at 15% 15%,#fff 0 2px,transparent 3px),linear-gradient(135deg,#ffe6ef,#f9b8d0 55%,#fceaf1);overflow-x:hidden}
+main{min-height:100vh;display:grid;place-items:center;padding:28px 16px;position:relative}
+.card{width:min(680px,100%);text-align:center}
+h1{font-size:clamp(2rem,7vw,3.4rem);margin:0 0 8px;color:#b83f72}
+.intro{font-size:1.08rem;margin:0 0 24px}
+.envelope-wrap{height:260px;display:grid;place-items:center;perspective:900px}
+.envelope{position:relative;width:min(340px,85vw);height:205px;background:#f28fb5;border-radius:8px;box-shadow:0 18px 35px #a9476b40;cursor:pointer;transition:transform .4s}
+.envelope:before{content:"";position:absolute;inset:0;background:linear-gradient(145deg,#f9b3cb,#e978a3);clip-path:polygon(0 0,50% 57%,100% 0);transform-origin:top;transition:transform .9s;z-index:4;border-radius:8px}
+.envelope:after{content:"";position:absolute;inset:0;background:linear-gradient(35deg,#f7a3bf,#fbd0df);clip-path:polygon(0 100%,50% 48%,100% 100%);z-index:3;border-radius:0 0 8px 8px}
+.seal{position:absolute;z-index:5;left:50%;top:55%;transform:translate(-50%,-50%);font-size:2.2rem;filter:drop-shadow(0 2px 2px #9d315d55);transition:opacity .3s}
+.hint{margin-top:12px;font-size:.95rem}
+.letter{display:none;background:var(--cream);padding:clamp(22px,5vw,42px);border:1px solid #f4bfd1;border-radius:18px;box-shadow:0 15px 45px #9d315d25;text-align:left;line-height:1.75;animation:rise 1.1s ease both;margin:10px auto 0}
+.letter h2{text-align:center;color:#b83f72;margin-top:0}
+.letter p{margin:0 0 14px}
+.signature{text-align:right;font-weight:bold;color:#b83f72;font-size:1.1rem}
+.open .envelope:before{transform:rotateX(180deg);z-index:1}
+.open .seal{opacity:0}
+.open .envelope{transform:translateY(-8px)}
+.open .letter{display:block}
+.open .hint{display:none}
+.music{margin:18px auto 0;background:#fff8fbcc;border:1px solid #f2b7cc;border-radius:14px;padding:13px;max-width:460px;font-family:Arial,sans-serif;font-size:.9rem}
+.music input{display:block;margin:10px auto;max-width:100%}
+.music small{display:block;line-height:1.4;color:#87556a}
+.taco{position:fixed;top:-50px;font-size:28px;pointer-events:none;z-index:10;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(420deg);opacity:.2}}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:480px){.envelope-wrap{height:230px}.envelope{height:175px}}
+</style>
+</head>
+<body>
+<main>
+<section class="card" id="scene">
+<h1>Para ti, Nani 💗</h1>
+<p class="intro">Preparé una pequeña sorpresa para ti…</p>
+<div class="envelope-wrap">
+  <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Abrir la carta">
+    <div class="seal">💗</div>
+  </div>
+</div>
+<p class="hint">Toca el sobre para abrirlo ✨</p>
+<article class="letter" id="letter">
+<h2>Para ti, Nani ❤️</h2>
+<p>Mi querida Nani:</p>
+<p>No sé si alguna vez voy a encontrar las palabras suficientes para explicarte lo mucho que te amo y lo importante que eres para mí, pero hoy quiero intentarlo.</p>
+<p>Quiero que sepas que te aprecio muchísimo, más de lo que quizás imaginas. Me encanta tenerte en mi vida, saber que existes y poder compartir contigo esos pequeños momentos que, aunque parezcan simples, para mí tienen un valor enorme.</p>
+<p>A veces me pongo a pensar en lo bonito que es encontrar a alguien que consigue sacarte una sonrisa incluso en los días más normales. Y tú tienes esa manera tan especial de hacer que todo se sienta un poquito más bonito.</p>
+<p>Quiero agradecerte por ser tú, por tu forma de ser, por cada sonrisa, cada conversación y cada pequeño detalle. Quizás no siempre encuentre la manera correcta de demostrarte todo lo que siento, pero nunca quiero que dudes de lo mucho que te quiero.</p>
+<p>Si pudiera pedir algo, sería que nunca te falten motivos para sonreír, que siempre encuentres algo bonito en tus días y que jamás olvides lo valiosa y especial que eres.</p>
+<p>Y si alguna vez tienes un día difícil, recuerda que hay alguien por aquí que te quiere muchísimo, que te aprecia de corazón y que se siente muy afortunado de tenerte en su vida.</p>
+<p>No quiero que esta carta sea solamente un conjunto de palabras bonitas. Quiero que sea un pequeño recordatorio de lo que significas para mí.</p>
+<p>Te amo muchísimo, Nani. Y espero que, al leer esto, puedas sentir aunque sea un poquito de todo el cariño que estoy intentando transmitirte.</p>
+<p class="signature">Con muchísimo amor,<br>Alejandro ❤️</p>
+</article>
+<div class="music">
+  <strong>🎵 Nuestra canción: “Diamantes” — Kenia OS</strong>
+  <small>Para que suene al abrir el sobre, selecciona aquí un archivo de audio MP3 de la canción. El navegador necesita que el audio esté disponible en tu dispositivo.</small>
+  <input id="audioFile" type="file" accept="audio/*">
+  <audio id="song" preload="auto" loop></audio>
+  <small id="status">La carta también se abrirá si todavía no has cargado la canción.</small>
+</div>
+</section>
+</main>
+<script>
+const scene=document.getElementById('scene');
+const envelope=document.getElementById('envelope');
+const input=document.getElementById('audioFile');
+const song=document.getElementById('song');
+const status=document.getElementById('status');
+let opened=false;
+input.addEventListener('change',()=>{
+  const file=input.files && input.files[0];
+  if(file){song.src=URL.createObjectURL(file);status.textContent='Audio listo. Toca el sobre para abrir la carta y comenzar la música.';}
+});
+function tacos(){
+  const emojis=['🌮','🌮','💗','✨'];
+  for(let i=0;i<22;i++){
+    const el=document.createElement('span');el.className='taco';el.textContent=emojis[Math.floor(Math.random()*emojis.length)];
+    el.style.left=Math.random()*100+'vw';el.style.animationDuration=(3+Math.random()*3)+'s';el.style.animationDelay=(Math.random()*.8)+'s';
+    document.body.appendChild(el);setTimeout(()=>el.remove(),7000);
+  }
+}
+async function openLetter(){
+ if(opened)return;opened=true;scene.classList.add('open');tacos();
+ if(song.src){try{await song.play();status.textContent='Reproduciendo mientras lees 💗';}catch(e){status.textContent='Toca reproducir en el control de audio si el navegador lo bloquea.';}}
+ else{status.textContent='¡La carta está abierta! Carga el MP3 para escuchar la canción mientras lees.';}
+}
+envelope.addEventListener('click',openLetter);
+envelope.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openLetter();}});
+</script>
+</body>
+</html>
